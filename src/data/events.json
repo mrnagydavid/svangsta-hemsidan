@@ -5492,6 +5492,30 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-6df5b325d00241f5a7af1414e229a088",
+    "title": "Expeditionen stängd",
+    "startDate": "2026-12-07T10:00",
+    "endDate": "2026-12-07T12:00",
+    "location": "Församlingsexpeditionen",
+    "description": "Expeditionen är stängd idag.\nExpeditionen är åter öppen tisdag 8 december 2026 mellan kl.10-12.00. \nDet går alltid bra att maila till expeditionen utanför våra expeditionstider: \nasarum-ringamala.forsamling@svenskakyrkan.se\nTfn 0454-32 86 00",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=6df5b325d00241f5a7af1414e229a088",
+    "forMembersOnly": false
+  },
+  {
+    "id": "church-1724bae961844776857c8f3caab77727",
+    "title": "CAFÈKVÄLL i PINGSTKYRKAN ASARUM",
+    "startDate": "2026-12-07T18:00",
+    "endDate": "2026-12-07T20:30",
+    "location": "Pingstkyrkan i Asarum",
+    "description": "Sjung med i advents- & julsånger & njut av fin musik!\nRebecka Bomark - sång, Elisabeth Türck - piano & Percy Larsson - trumpet\nGröt & skinkmacka \nSamvaro - Servering - Lotterier - Välkomna\nArr: Asarums Församlingskår",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=1724bae961844776857c8f3caab77727",
+    "forMembersOnly": false
+  },
+  {
     "id": "gymnasterna-vuxengympa-ht2026-week14",
     "title": "Vuxengympa (Vecka 14/14 - Sista)",
     "startDate": "2026-12-07T18:30",
