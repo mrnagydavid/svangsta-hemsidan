@@ -5562,5 +5562,65 @@
     "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
     "link": "https://www.svenskakyrkan.se/kalender?eventId=b3a7354ea5de4b07ada19d7c07bb4605",
     "forMembersOnly": false
+  },
+  {
+    "id": "church-0f9a1103570145bd8465d1d71653e5c2",
+    "title": "MÄSSA",
+    "startDate": "2026-12-13T11:00",
+    "endDate": "2026-12-13T12:00",
+    "location": "Asarums kyrka",
+    "description": "",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=0f9a1103570145bd8465d1d71653e5c2",
+    "forMembersOnly": false
+  },
+  {
+    "id": "esport-21698147",
+    "title": "SvängstaLanet vår 2027",
+    "startDate": "2027-03-26T15:00",
+    "endDate": "2027-03-26T23:59",
+    "location": "Medborgarhuset Svängsta",
+    "description": "SvängstaLanet\n\nPlats: Medborgarhuset Svängsta",
+    "organizer": "Svängsta E-sportförening",
+    "organizerLink": "forening-esport.html",
+    "link": "https://www.svangstaesport.se/svangstaesport-svangstalanet/aktivitet/21698147/svangstalanet-var-2027",
+    "forMembersOnly": false
+  },
+  {
+    "id": "esport-21698148",
+    "title": "SvängstaLanet vår 2027",
+    "startDate": "2027-03-27T00:00",
+    "endDate": "2027-03-27T23:59",
+    "location": "Medborgarhuset Svängsta",
+    "description": "SvängstaLanet\n\nPlats: Medborgarhuset Svängsta",
+    "organizer": "Svängsta E-sportförening",
+    "organizerLink": "forening-esport.html",
+    "link": "https://www.svangstaesport.se/svangstaesport-svangstalanet/aktivitet/21698148/svangstalanet-var-2027",
+    "forMembersOnly": false
+  },
+  {
+    "id": "esport-21698149",
+    "title": "SvängstaLanet vår 2027",
+    "startDate": "2027-03-28T00:00",
+    "endDate": "2027-03-28T23:59",
+    "location": "Medborgarhuset Svängsta",
+    "description": "SvängstaLanet\n\nPlats: Medborgarhuset Svängsta",
+    "organizer": "Svängsta E-sportförening",
+    "organizerLink": "forening-esport.html",
+    "link": "https://www.svangstaesport.se/svangstaesport-svangstalanet/aktivitet/21698149/svangstalanet-var-2027",
+    "forMembersOnly": false
+  },
+  {
+    "id": "esport-21698150",
+    "title": "SvängstaLanet vår 2027",
+    "startDate": "2027-03-29T00:00",
+    "endDate": "2027-03-29T12:00",
+    "location": "Medborgarhuset Svängsta",
+    "description": "SvängstaLanet\n\nPlats: Medborgarhuset Svängsta",
+    "organizer": "Svängsta E-sportförening",
+    "organizerLink": "forening-esport.html",
+    "link": "https://www.svangstaesport.se/svangstaesport-svangstalanet/aktivitet/21698150/svangstalanet-var-2027",
+    "forMembersOnly": false
   }
 ]
