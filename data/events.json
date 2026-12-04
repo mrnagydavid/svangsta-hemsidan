@@ -5576,6 +5576,30 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-5e31e64531f34ef683a3dcb168aaae90",
+    "title": "Luciakonsert",
+    "startDate": "2026-12-13T16:00",
+    "endDate": "2026-12-13T17:00",
+    "location": "Asarums kyrka",
+    "description": "Luciakören tillsammans med  Peace Out Kids/Youth \nunder ledning av Jennie Bentzer-Sigurdsson & Elisabeth Türck.\nAlla insamlade medel går till JULINSAMLINGEN ”Sprid ljus i mörkret”",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=5e31e64531f34ef683a3dcb168aaae90",
+    "forMembersOnly": false
+  },
+  {
+    "id": "church-2023b580cabc4c8c967024a17ec3b4b3",
+    "title": "Trivsel & Promenad - sista för terminen",
+    "startDate": "2026-12-14T09:00",
+    "endDate": "2026-12-14T11:00",
+    "location": "Ringamåla skola",
+    "description": "Promenad & Trivsel Måndagar kl 9.00 i Ringamåla skola.\nDu som vill och kan är välkommen att promenera,\neller bara komma in i värmen & trivas tillsammans,\nmed en enkel fika!",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=2023b580cabc4c8c967024a17ec3b4b3",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
