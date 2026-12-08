@@ -5612,6 +5612,42 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-8dc55a187b5c4f8da054b123a691381b",
+    "title": "Öppen dörr på Hjärtat",
+    "startDate": "2026-12-17T13:00",
+    "endDate": "2026-12-17T16:00",
+    "location": "Hjärtat i byn - Asarum",
+    "description": "Öppen dörr på HJÄRTAT i Asarum\nVår lilla lokal mitt i byn, på Storgatan 28.\n\nTisdagar & Torsdagar kl 13.00-16.00\nEn mötesplats för alla åldrar.\nKom in en stund för prat och fika. Här finns gemenskap!",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=8dc55a187b5c4f8da054b123a691381b",
+    "forMembersOnly": false
+  },
+  {
+    "id": "church-f0a4faece12642879472b314d3395e18",
+    "title": "MÄSSA",
+    "startDate": "2026-12-20T11:00",
+    "endDate": "2026-12-20T12:00",
+    "location": "Ringamåla kyrka",
+    "description": "",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=f0a4faece12642879472b314d3395e18",
+    "forMembersOnly": false
+  },
+  {
+    "id": "church-cdc99eea27654f769e85e3c718b87fa7",
+    "title": "Öppen dörr på Hjärtat",
+    "startDate": "2026-12-22T13:00",
+    "endDate": "2026-12-22T16:00",
+    "location": "Hjärtat i byn - Asarum",
+    "description": "Öppen dörr på HJÄRTAT i Asarum\nVår lilla lokal mitt i byn, på Storgatan 28.\n\nTisdagar & Torsdagar kl 13.00-16.00\nEn mötesplats för alla åldrar.\nKom in en stund för prat och fika. Här finns gemenskap!",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=cdc99eea27654f769e85e3c718b87fa7",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
