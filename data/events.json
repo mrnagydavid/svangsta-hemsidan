@@ -5648,6 +5648,18 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-5400c22d050041af9db7cef19052907f",
+    "title": "LEVANDE JULKRUBBA",
+    "startDate": "2026-12-24T10:00",
+    "endDate": "2026-12-24T11:00",
+    "location": "Asarums kyrka",
+    "description": "Levande Julkrubba - för barn & familj med mycket musik.",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=5400c22d050041af9db7cef19052907f",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
