@@ -5660,6 +5660,18 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-26a6581d80474623a4d8ac3c03a7a6d6",
+    "title": "JULBÖN",
+    "startDate": "2026-12-24T16:00",
+    "endDate": "2026-12-24T17:00",
+    "location": "Asarums kyrka",
+    "description": "Jens U. Nilsson sjunger vackra julsånger.",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=26a6581d80474623a4d8ac3c03a7a6d6",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
