@@ -5672,6 +5672,18 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-599f54b86f7849baadf15f20dae994d7",
+    "title": "Midnattsmässa",
+    "startDate": "2026-12-24T23:30",
+    "endDate": "2026-12-26",
+    "location": "Asarums kyrka",
+    "description": "Chorus-kören medverkar; Solist: Rebecka Bomark",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=599f54b86f7849baadf15f20dae994d7",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
