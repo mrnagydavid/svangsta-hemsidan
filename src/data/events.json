@@ -5732,6 +5732,18 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-ddbf3e1aa1494e0683bcb1d1438ce0a4",
+    "title": "Nyårsbön",
+    "startDate": "2026-12-31T16:00",
+    "endDate": "2026-12-31T17:00",
+    "location": "Asarums kyrka",
+    "description": "Emma Enström - solist",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=ddbf3e1aa1494e0683bcb1d1438ce0a4",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
