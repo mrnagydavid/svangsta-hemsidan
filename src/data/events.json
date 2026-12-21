@@ -5744,6 +5744,18 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-4a651d5197584db58ceb2e82fcbb2ebc",
+    "title": "Musikgudstjänst",
+    "startDate": "2027-01-01T16:00",
+    "endDate": "2027-01-01T17:00",
+    "location": "Ringamåla kyrka",
+    "description": "Jenny Samuelsson - flöjt",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=4a651d5197584db58ceb2e82fcbb2ebc",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
