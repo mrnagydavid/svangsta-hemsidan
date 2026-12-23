@@ -5756,6 +5756,18 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-ccd77e1ba73c442499df9c508e428c51",
+    "title": "MÄSSA",
+    "startDate": "2027-01-03T11:00",
+    "endDate": "2027-01-03T12:00",
+    "location": "Asarums kyrka",
+    "description": "",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=ccd77e1ba73c442499df9c508e428c51",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
