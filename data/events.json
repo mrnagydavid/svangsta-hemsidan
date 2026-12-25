@@ -5768,6 +5768,42 @@
     "forMembersOnly": false
   },
   {
+    "id": "church-b8b432bd7e7048f6be622f2f8add7a46",
+    "title": "Öppen dörr på Hjärtat - idag till kl. 15",
+    "startDate": "2027-01-05T13:00",
+    "endDate": "2027-01-05T15:00",
+    "location": "Hjärtat i byn - Asarum",
+    "description": "Öppen dörr på HJÄRTAT i Asarum\nVår lilla lokal mitt i byn, på Storgatan 28.\n\nTisdagar & Torsdagar kl 13.00-16.00\nEn mötesplats för alla åldrar.\nKom in en stund för prat och fika. Här finns gemenskap!",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=b8b432bd7e7048f6be622f2f8add7a46",
+    "forMembersOnly": false
+  },
+  {
+    "id": "church-a120ecbb3022430f913e6a8d0f6bdc99",
+    "title": "Musikgudstjänst",
+    "startDate": "2027-01-06T16:00",
+    "endDate": "2027-01-06T17:00",
+    "location": "Asarums kyrka",
+    "description": "Sång- och trumpetsolist Johan Tötterström",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=a120ecbb3022430f913e6a8d0f6bdc99",
+    "forMembersOnly": false
+  },
+  {
+    "id": "church-a27eee5cfc3e4ccfae1a989f032a28f9",
+    "title": "Öppen dörr på Hjärtat",
+    "startDate": "2027-01-07T13:00",
+    "endDate": "2027-01-07T16:00",
+    "location": "Hjärtat i byn - Asarum",
+    "description": "Öppen dörr på HJÄRTAT i Asarum\nVår lilla lokal mitt i byn, på Storgatan 28.\n\nTisdagar & Torsdagar kl 13.00-16.00\nEn mötesplats för alla åldrar.\nKom in en stund för prat och fika. Här finns gemenskap!",
+    "organizer": "Svängsta kyrka",
+    "organizerLink": "https://www.svenskakyrkan.se/asarum-ringamala",
+    "link": "https://www.svenskakyrkan.se/kalender?eventId=a27eee5cfc3e4ccfae1a989f032a28f9",
+    "forMembersOnly": false
+  },
+  {
     "id": "esport-21698147",
     "title": "SvängstaLanet vår 2027",
     "startDate": "2027-03-26T15:00",
